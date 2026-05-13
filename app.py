@@ -2,7 +2,7 @@ import streamlit as st
 import folium
 from streamlit_folium import st_folium
 
-st.title("Mapa con Streamlit + Leaflet")
+st.title("Mapa con Streamlit + Leaflet; main")
 
 # Crear mapa centrado (ej: Colombia)
 m = folium.Map(location=[3.45, -76.53], zoom_start=10)
